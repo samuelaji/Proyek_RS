@@ -49,5 +49,4 @@ $RECYCLE.BIN/
 .DS_Store
 
 # Opsional: hapus tanda pagar (#) jika tidak ingin push dataset atau model
-# data/
 # models/
