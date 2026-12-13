@@ -1,0 +1,23 @@
+# Otomatis normalkan line endings untuk file teks
+* text=auto eol=lf
+
+# Pastikan script Python, Jupyter, dan Markdown selalu LF
+*.py text eol=lf
+*.ipynb text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Script khusus Windows tetap CRLF jika ada
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# File biner jangan diubah
+*.png binary
+*.jpg binary
+*.pkl binary
+*.pt binary
+*.h5 binary
+*.onnx binary

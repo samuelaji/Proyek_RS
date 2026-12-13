@@ -1,1 +1,53 @@
-.idea
+# JetBrains / PyCharm IDE
+.idea/
+*.iml
+
+# Visual Studio Code (antisipasi jika teman pakai VS Code di Windows)
+.vscode/
+*.code-workspace
+
+# Virtual environment (Linux & Windows)
+.venv/
+venv/
+env/
+ENV/
+.venv*/
+
+# Python bytecode & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+dist/
+build/
+*.whl
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Windows OS junk files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux / macOS temporary files
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.DS_Store
+
+# Opsional: hapus tanda pagar (#) jika tidak ingin push dataset atau model
+# data/
+# models/
